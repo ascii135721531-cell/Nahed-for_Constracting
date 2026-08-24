@@ -57,7 +57,7 @@ const lenis = new Lenis({
 
     themeToggleBtn.addEventListener('click', () => {
       const currentTheme = htmlElement.getAttribute('data-theme');
-      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
       
       htmlElement.setAttribute('data-theme', newTheme);
       
@@ -70,6 +70,7 @@ const lenis = new Lenis({
         icon.classList.add('fa-moon');
       }
     });
+
 
     // 6. عداد الأرقام التفاعلي (Animated Counter on Scroll)
     const counters = document.querySelectorAll('.counter');
