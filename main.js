@@ -41,7 +41,6 @@ const lenis = new Lenis({
       }, 100);
     });
 
-    // 4. تغيير خلفية النافبار عند النزول (Sticky Glass Navbar)
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
       if (window.scrollY > 50) {
